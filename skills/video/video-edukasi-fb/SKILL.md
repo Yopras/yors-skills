@@ -26,3 +26,7 @@ Hasil akhir: MP4 vertikal 720x1280 siap posting Reels + Story, plus caption.
 4. Periksa frame contoh: teks terbaca, tidak overlap, mulut tidak kebesaran.
 5. Encode MP4 H.264, yuv420p, AAC, faststart. Verifikasi dengan ffprobe.
 6. Kirim file langsung ke user, tunggu persetujuan, baru posting.
+
+## Presenter: Nara
+
+Presenter tetapnya **Nara**, perempuan muda Indonesia: rambut hitam kecokelatan sebahu, poni miring, jepit bintang koral, cardigan tosca `#159A8C`, kaos mustard `#F4B942`, celana navy `#274C77`, sepatu putih-koral, kulit cokelat muda hangat, mata besar cokelat, mulut kecil proporsional. Cocok dengan suara narasi perempuan hangat. Detail lengkap (proporsi, ukuran mulut, palet, ekspresi, pose, aturan kedip/lip-sync, prompt konsisten) ada di `konten-fb/avatar-reporter/detail-avatar.md` dan character sheet 6 pose di `konten-fb/avatar-reporter/character-sheet.jpg`. Jangan ganti ciri khasnya (jepit bintang, cardigan tosca, kaos mustard) supaya penonton mengenali Nara di tiap video.
