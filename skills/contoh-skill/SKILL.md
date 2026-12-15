@@ -1,28 +1,29 @@
 ---
-name: video-edukasi-fb
-description: "Buat video edukasi vertikal untuk Facebook Reels dan Story. Gunakan saat user minta video kenapa, explainer, tutorial animasi, atau konten edukasi Facebook."
+name: contoh-skill
+description: "Template skill kosong. Salin folder ini, ganti nama dan deskripsinya sesuai pekerjaan yang mau dibuatkan skill."
 ---
 
-# Video Edukasi Facebook
+# Contoh Skill
 
-Hasil akhir: MP4 vertikal 720x1280 siap posting Reels + Story, plus caption.
+Tulis di sini skill ini untuk apa dan hasil akhirnya apa.
+
+## Kapan dipakai
+
+- User minta pekerjaan ini
+- User menyebut kata kunci pekerjaan ini
 
 ## Aturan wajib
 
-1. Gaya default: animasi flat bergerak, aset buatan sendiri. Jangan menyalin aset/frame kreator lain.
-2. DILARANG label "BAGIAN x/y", titik/bar progress.
-3. Subtitle persis teks narasi, sinkron per kata/frasa, rapi, tidak tumpang tindih, tidak terpotong.
-4. Mulut presenter kecil dan proporsional, membuka-menutup sinkron dengan suara.
-5. Suara narasi: perempuan Indonesia hangat dan ceria, tempo lebih lambat, jelas, natural.
-6. Caption natural, tidak templat.
-7. Story harus video yang benar-benar bisa diputar, bukan thumbnail share Reel.
-8. Jangan posting sebelum user menyetujui hasil akhir.
+1. Tulis aturan yang tidak boleh dilanggar.
+2. Tulis format hasil akhir: bahasa, panjang, struktur.
+3. Tulis hal yang dilarang.
 
 ## Langkah kerja
 
-1. Tulis naskah pendek, pecah per frasa untuk subtitle.
-2. Buat suara narasi, ukur timing tiap frasa.
-3. Render animasi + subtitle + mulut presenter sinkron timing.
-4. Periksa frame contoh: teks terbaca, tidak overlap, mulut tidak kebesaran.
-5. Encode MP4 H.264, yuv420p, AAC, faststart. Verifikasi dengan ffprobe.
-6. Kirim file langsung ke user, tunggu persetujuan, baru posting.
+1. Kumpulkan input yang dibutuhkan.
+2. Kerjakan langkah demi langkah.
+3. Periksa hasil sebelum dikirim ke user.
+
+## Catatan
+
+Jangan simpan password atau API key di dalam skill.
